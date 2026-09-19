@@ -1,0 +1,3 @@
+# Welcome to the FreeTV Wiki
+
+<img src="https://github.com/freetv-today/freetv-viewer/blob/main/public/assets/freetv.png" width="250" align="left"> You can learn all about the FreeTV platform here. The three main components are: the Viewer, the Admin Dashboard, and the Data. There is also a Tooling package that developers can download to help them build and maintain a FreeTV instance of their own. 
